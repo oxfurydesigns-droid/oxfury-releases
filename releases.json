@@ -39,17 +39,17 @@
       "assets": [
         {
           "filename": "OX.M4.mtz",
-          "label": "Download MTZ (HyperOS 3)",
+          "label": "MTZ (HyperOS 3)",
           "format": "MTZ"
         },
         {
           "filename": "OX.M4.os2.mtz",
-          "label": "Download MTZ (HyperOS 1 & 2)",
+          "label": "MTZ (HyperOS 1 & 2)",
           "format": "MTZ"
         },
         {
           "filename": "Themes.com.android.thememanager.bak",
-          "label": "Download Backup File",
+          "label": "Backup File",
           "format": "BAK"
         }
       ]
