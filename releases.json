@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "defaultProvider": "github",
+  "defaultRepo": "oxfurydesigns-droid/oxfury-releases",
+  "items": {
+    "test-release": {
+      "provider": "github",
+      "repo": "oxfurydesigns-droid/oxfury-releases",
+      "tag": "test-release-v1.0",
+      "title": "OX \u00d7 MS Test Release Package",
+      "showStats": true,
+      "assets": [
+        {
+          "filename": "oxfury-test-theme.mtz",
+          "label": "Download Test MTZ",
+          "format": "MTZ",
+          "compat": "Test Asset"
+        },
+        {
+          "filename": "oxfury-test-backup.zip",
+          "label": "Download Test ZIP",
+          "format": "ZIP",
+          "compat": "Test Archive"
+        }
+      ]
+    }
+  }
+}
