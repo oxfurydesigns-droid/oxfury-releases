@@ -25,6 +25,24 @@
           "format": "ZIP"
         }
       ]
+    },
+    "ox-m4": {
+      "provider": "github",
+      "repo": "oxfurydesigns-droid/oxfury-releases",
+      "themeId": "ox-m4",
+      "displayName": "OX M4",
+      "generation": "",
+      "updateVersion": "0.1",
+      "tag": "ox-m4-0.1",
+      "showStats": true,
+      "previousReleases": [],
+      "assets": [
+        {
+          "filename": "OX.M4.mtz.zip",
+          "label": "Download MTZ",
+          "format": "MTZ"
+        }
+      ]
     }
   }
 }
