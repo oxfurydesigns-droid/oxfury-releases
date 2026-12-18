@@ -165,6 +165,34 @@
           "format": "BAK"
         }
       ]
+    },
+    "ox-m2": {
+      "provider": "github",
+      "repo": "oxfurydesigns-droid/oxfury-releases",
+      "themeId": "ox-m2",
+      "displayName": "OX M2",
+      "generation": "",
+      "updateVersion": "0.1",
+      "tag": "ox-m2-0.1",
+      "showStats": false,
+      "previousReleases": [],
+      "assets": [
+        {
+          "filename": "OX.M2.mtz",
+          "label": "MTZ (HyperOS 3)",
+          "format": "MTZ"
+        },
+        {
+          "filename": "OX.M2.os2.mtz",
+          "label": "MTZ (HyperOS 1 & 2)",
+          "format": "MTZ"
+        },
+        {
+          "filename": "Themes.com.android.thememanager.bak",
+          "label": "Backup File",
+          "format": "BAK"
+        }
+      ]
     }
   }
 }
