@@ -11,7 +11,7 @@
       "generation": "",
       "updateVersion": "0.1",
       "tag": "test-release-v1.0",
-      "showStats": true,
+      "showStats": false,
       "previousReleases": [],
       "assets": [
         {
@@ -34,7 +34,7 @@
       "generation": "",
       "updateVersion": "0.1",
       "tag": "ox-m4-0.1",
-      "showStats": true,
+      "showStats": false,
       "previousReleases": [],
       "assets": [
         {
