@@ -109,6 +109,34 @@
           "format": "BAK"
         }
       ]
+    },
+    "ox-gr4": {
+      "provider": "github",
+      "repo": "oxfurydesigns-droid/oxfury-releases",
+      "themeId": "ox-gr4",
+      "displayName": "OX GR4",
+      "generation": "",
+      "updateVersion": "0.1",
+      "tag": "ox-gr4-0.1",
+      "showStats": false,
+      "previousReleases": [],
+      "assets": [
+        {
+          "filename": "OX.GR4.mtz",
+          "label": "MTZ (HyperOS 3)",
+          "format": "MTZ"
+        },
+        {
+          "filename": "OX.GR4.os2.mtz",
+          "label": "MTZ (HyperOS 1 & 2)",
+          "format": "MTZ"
+        },
+        {
+          "filename": "Themes.com.android.thememanager.bak",
+          "label": "Backup File",
+          "format": "BAK"
+        }
+      ]
     }
   }
 }
