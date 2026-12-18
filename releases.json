@@ -277,6 +277,29 @@
           "format": "BAK"
         }
       ]
+    },
+    "ms-m4": {
+      "provider": "github",
+      "repo": "oxfurydesigns-droid/oxfury-releases",
+      "themeId": "ms-m4",
+      "displayName": "MS M4",
+      "generation": "",
+      "updateVersion": "0.1",
+      "tag": "ms-m4-0.1",
+      "showStats": false,
+      "previousReleases": [],
+      "assets": [
+        {
+          "filename": "MS.M4.mtz",
+          "label": "Download MTZ",
+          "format": "MTZ"
+        },
+        {
+          "filename": "Themes.com.android.thememanager.bak",
+          "label": "Backup File",
+          "format": "BAK"
+        }
+      ]
     }
   }
 }
