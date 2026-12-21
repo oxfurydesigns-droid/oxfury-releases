@@ -412,6 +412,34 @@
           "format": "ZIP"
         }
       ]
+    },
+    "ox-g6": {
+      "provider": "github",
+      "repo": "oxfurydesigns-droid/oxfury-releases",
+      "themeId": "ox-g6",
+      "displayName": "OX G6",
+      "generation": "",
+      "updateVersion": "0.1",
+      "tag": "ox-g6-0.1",
+      "showStats": false,
+      "previousReleases": [],
+      "assets": [
+        {
+          "filename": "OX.G6.mtz",
+          "label": "MTZ (HyperOS 3)",
+          "format": "MTZ"
+        },
+        {
+          "filename": "OX.G6.os2.mtz",
+          "label": "MTZ (HyperOS 1 & 2)",
+          "format": "MTZ"
+        },
+        {
+          "filename": "OX-G6-Backup.zip",
+          "label": "Backup File",
+          "format": "ZIP"
+        }
+      ]
     }
   }
 }
