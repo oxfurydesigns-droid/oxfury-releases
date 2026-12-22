@@ -440,6 +440,34 @@
           "format": "ZIP"
         }
       ]
+    },
+    "ox-g3": {
+      "provider": "github",
+      "repo": "oxfurydesigns-droid/oxfury-releases",
+      "themeId": "ox-g3",
+      "displayName": "OX G3",
+      "generation": "",
+      "updateVersion": "0.1",
+      "tag": "ox-g3-0.1",
+      "showStats": false,
+      "previousReleases": [],
+      "assets": [
+        {
+          "filename": "OX.G3.mtz",
+          "label": "MTZ (HyperOS 3)",
+          "format": "MTZ"
+        },
+        {
+          "filename": "OX.G3.os2.mtz",
+          "label": "MTZ (HyperOS 1 & 2)",
+          "format": "MTZ"
+        },
+        {
+          "filename": "OX-G3-Backup.zip",
+          "label": "Backup File",
+          "format": "ZIP"
+        }
+      ]
     }
   }
 }
