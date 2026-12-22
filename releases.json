@@ -291,7 +291,7 @@
       "assets": [
         {
           "filename": "MS.M4.mtz",
-          "label": "Download MTZ",
+          "label": "MTZ (HyperOS 3 & 4)",
           "format": "MTZ"
         },
         {
