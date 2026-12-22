@@ -390,7 +390,7 @@
       "repo": "oxfurydesigns-droid/oxfury-releases",
       "themeId": "ms-g6-v3",
       "displayName": "MS G6 V3",
-      "generation": "",
+      "generation": "V3",
       "updateVersion": "0.1",
       "tag": "ms-g6-v3-0.1",
       "showStats": false,
@@ -398,7 +398,7 @@
       "assets": [
         {
           "filename": "MS.G6.V3.mtz",
-          "label": "MTZ (HyperOS 3)",
+          "label": "MTZ (HyperOS 3 & 4)",
           "format": "MTZ"
         },
         {
