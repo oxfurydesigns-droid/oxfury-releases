@@ -496,6 +496,34 @@
           "format": "ZIP"
         }
       ]
+    },
+    "ox-ls": {
+      "provider": "github",
+      "repo": "oxfurydesigns-droid/oxfury-releases",
+      "themeId": "ox-ls",
+      "displayName": "OX LS",
+      "generation": "",
+      "updateVersion": "0.1",
+      "tag": "ox-ls-0.1",
+      "showStats": false,
+      "previousReleases": [],
+      "assets": [
+        {
+          "filename": "OX.LS.mtz",
+          "label": "MTZ (HyperOS 3 & 4)",
+          "format": "MTZ"
+        },
+        {
+          "filename": "OX.LS.os2.mtz",
+          "label": "MTZ (HyperOS 1 & 2)",
+          "format": "MTZ"
+        },
+        {
+          "filename": "OX-LS-Backup.zip",
+          "label": "Backup File",
+          "format": "ZIP"
+        }
+      ]
     }
   }
 }
