@@ -524,6 +524,34 @@
           "format": "ZIP"
         }
       ]
+    },
+    "ms-liquid": {
+      "provider": "github",
+      "repo": "oxfurydesigns-droid/oxfury-releases",
+      "themeId": "ms-liquid",
+      "displayName": "MS Liquid",
+      "generation": "",
+      "updateVersion": "0.1",
+      "tag": "ms-liquid-0.1",
+      "showStats": false,
+      "previousReleases": [],
+      "assets": [
+        {
+          "filename": "MS.Liquid.mtz",
+          "label": "MTZ (HyperOS 3 & 4)",
+          "format": "MTZ"
+        },
+        {
+          "filename": "MS.Liquid.os2.mtz",
+          "label": "MTZ (HyperOS 1 & 2)",
+          "format": "MTZ"
+        },
+        {
+          "filename": "NEW-THEME-Backup.zip",
+          "label": "Backup File",
+          "format": "ZIP"
+        }
+      ]
     }
   }
 }
