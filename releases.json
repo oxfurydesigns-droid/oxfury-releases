@@ -601,6 +601,11 @@
           "filename": "Moon.Light.os2.mtz",
           "label": "MTZ (HyperOS 1 & 2)",
           "format": "MTZ"
+        },
+        {
+          "filename": "MOON-LIGHT-Backup.zip",
+          "label": "Backup File",
+          "format": "ZIP"
         }
       ]
     }
