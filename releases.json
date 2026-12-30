@@ -284,14 +284,40 @@
       "themeId": "ms-m4",
       "displayName": "MS M4",
       "generation": "",
-      "updateVersion": "0.1",
-      "tag": "ms-m4-0.1",
+      "updateVersion": "0.2",
+      "releasedAt": "2026-12-07",
+      "tag": "ms-m4-0.2",
       "showStats": false,
-      "previousReleases": [],
+      "previousReleases": [
+        {
+          "updateVersion": "0.1",
+          "tag": "ms-m4-0.1",
+          "releasedAt": "2026-12-18",
+          "assets": [
+            {
+              "name": "MS.M4.mtz",
+              "label": "MTZ (HyperOS 3 & 4)",
+              "size": 65574681,
+              "downloadUrl": "https://github.com/oxfurydesigns-droid/oxfury-releases/releases/download/ms-m4-0.1/MS.M4.mtz"
+            },
+            {
+              "name": "MS-M4-Backup.zip",
+              "label": "Backup File",
+              "size": 77981024,
+              "downloadUrl": "https://github.com/oxfurydesigns-droid/oxfury-releases/releases/download/ms-m4-0.1/MS-M4-Backup.zip"
+            }
+          ]
+        }
+      ],
       "assets": [
         {
           "filename": "MS.M4.mtz",
           "label": "MTZ (HyperOS 3 & 4)",
+          "format": "MTZ"
+        },
+        {
+          "filename": "MS.M4.os2.mtz",
+          "label": "MTZ (HyperOS 1 & 2)",
           "format": "MTZ"
         },
         {
